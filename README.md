@@ -62,9 +62,15 @@ Skills work on every Claude plan. ([Anthropic's guide](https://support.claude.co
 /plugin install walkable-home@walkable-home
 ```
 
+### Only want to try it once?
+
+Give an assistant that can run programs, such as Claude Code, the link and your wish in one message. It fetches the folder and follows it, nothing gets installed:
+
+> Use the skill at https://github.com/blnk14/walkable-home and make me a bedroom I can walk through, 3.6 x 3.2 m, door on a short side, window opposite.
+
 ### Codex, Gemini CLI, Cursor, GitHub Copilot and others
 
-The folder `skills/walkable-home` follows the open [Agent Skills](https://agentskills.io) format. With the [GitHub command line](https://cli.github.com/manual/gh_skill_install):
+The folder `skills/walkable-home` follows the open [Agent Skills](https://agentskills.io) format. With the [GitHub command line](https://cli.github.com/manual/gh_skill_install), version 2.90 or newer:
 
 ```
 gh skill install blnk14/walkable-home walkable-home --agent codex --scope user

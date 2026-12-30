@@ -170,6 +170,9 @@ vCap=transformed.y-cut; transformed.y=min(transformed.y,cut-.004);
 #endif
 #include <project_vertex>
 vec4 worldPosition=modelMatrix*vec4(transformed,1.); vW=worldPosition.xyz; vN=normalize(mat3(modelMatrix)*objectNormal);
+#ifdef CAP
+if(cut<50.&&dot(vN,cameraPosition-vW)<0.) gl_Position=projectionMatrix*viewMatrix*vec4(vW+normalize(cameraPosition-vW)*.004,1.); // the inside of a cut wall and the back of a wardrobe against it lie in one plane: the wall wins
+#endif
 #include <shadowmap_vertex>
 }`;
 // Preparing a program takes a computer up to a second, and a home has many surfaces. So they share programs that know several families, also those of the finishes one can still pick: changing a floor then needs no preparing. But the time grows faster than the text: one program for all ten families of a big home took six seconds. So each holds a handful of them (MOST letters), and the computer gets them ready side by side. now: what the home shows, more: what one can still pick. Only what is drawn in another way keeps its own: see-through things, mirrors on a wall, ground that is cut open
