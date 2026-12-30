@@ -40,7 +40,7 @@ Do as much as the question needs and no more: one wall for a painting, one room 
 | Their own picture on a wall, or something unusual: a doghouse, a piano, an aquarium | the spot where it goes. One thing can also stand alone on a patch of lawn | `own-things.md` |
 | The outside: facade, roof, terrace, garden | the walls, openings and roof of the house, and the outdoor rooms round it | `own-things.md` |
 | The home they live in, from photos or a video | its rooms, with everything in them as pieces that can be moved and swapped | `photos.md` |
-| Something to send round: a short film, pictures of the home for people who will not open a 3D page | the page first, then a film of it with a route you choose | `film.md` |
+| Something to send round: a short film with music that ends on the floor plan, pictures of the home for people who will not open a 3D page | the page first, then a film of it with a route you choose | `film.md` |
 | Something the page does not do: a thing that opens or moves, a question only this home has, a place that is no home | the place as usual, and an `extend.js` that does it | `extend.md` |
 
 `references/home-json.md` is always needed: it has the words for `home.json`.
@@ -91,7 +91,7 @@ These are reasons, not rules. Where a room gives you a better reason, follow the
    Then the pieces everybody looks at, the sofa, the dining chairs, the big lamp, what they own themselves: a small script each, laid over the shop's photos and tuned by the computer until it is that product (`references/scripts.md`). For `detailed` the two or three that count, for a showpiece all that stand out, joinery too.
    Walking, swapping and undo are tested already; you need not test them. What you wrote in `extend.js` you do: `node S/play.mjs index.html play.jpg "press Doors" "film 2"` uses the page like a visitor and shows every step.
 5. **Hand over.** Build once more without `--draft` and take one last sheet. Then give them the page itself. It is one file of 1 to 2.5 MB: pass on the file, never retype or paste its code. In Claude, create an artifact from `index.html` if you can: it stays private until the person shares it, and it is the easy way onto a phone. Declare `sample` with images and web search for it if your tools allow that: then the page itself can turn a photo into a piece ("From a photo"), drawn by the Claude of whoever looks at it. Otherwise put the file where they can download it, and say that an iPhone opens it only from a web link. The page fetches three.js from the internet when it opens, and the shop links need it too. A detailed page still opens without: a small stand-in then draws the same rooms.
-   Say in a few lines: the total, how much of it is a guess, what you assumed, what did not fit, and which sizes to tape before buying. Keep `home.json`: later wishes are small edits there. If others should see it as well, offer a film of half a minute or a few pictures (`film.md`): they open on any phone, without Claude. The page's "Copy my changes" button gives the person's own swaps and moves as text to paste back to you.
+   Say in a few lines: the total, how much of it is a guess, what you assumed, what did not fit, and which sizes to tape before buying. Keep `home.json`: later wishes are small edits there. If others should see it as well, offer a short film with music or a few pictures (`film.md`): they open on any phone, without Claude. The page's "Copy my changes" button gives the person's own swaps and moves as text to paste back to you.
 
 ## Where you are working
 

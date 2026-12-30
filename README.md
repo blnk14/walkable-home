@@ -15,7 +15,7 @@ Walkable home is a *skill*: a folder of instructions and scripts for an AI assis
 - **Find your way on a real floor plan.** From a film of your flat the assistant draws its best guess first and asks whether it is right.
 - **Try what you own or made yourself:** your armchair from a photo, your painting on the wall.
 - **Go outside:** cladding, roof, terrace, plants, even a doghouse.
-- **Send it round as a film.** Half a minute through the home, close-ups, day turning into evening, one style becoming another, and still pictures. For everybody who would rather watch than walk. The film needs Chrome or Edge on the computer where the assistant works.
+- **Send it round as a film.** Under a minute through the home, with music: close-ups, one style becoming another, evening falling, and at the end the furnished house turns into its floor plan. Still pictures too. The music is worked out by the computer, so nobody else has rights to it, or use a song of your own. For everybody who would rather watch than walk. The film needs Chrome or Edge on the computer where the assistant works.
 - **Make it do something:** wardrobe doors that open, a robot vacuum that shows where it gets stuck, a film of moving day. The assistant writes that part for you. It works for a stage, a shop or a stand at a fair as well.
 
 There is nothing to sign up for, no server and no tracking. The page is one file, and it belongs to you.
@@ -40,7 +40,7 @@ Write as you would to a friend. For example:
 
 > What would our house look like in dark green with a light roof, and where could the dog's house go? (photos)
 
-> Make a short film of it for my parents. Start outside, and show the living room in the evening.
+> Make a short film of it for my parents. Start outside, show the living room in the evening, and put calm music under it.
 
 > Our school stage is 8 x 5 m. What do people see from the tenth row, and does every piece of the set fit through the side door?
 
@@ -94,7 +94,7 @@ The skill is worth it when the page has to be *used*:
 - **Things to buy.** Prices seen in a shop and dated, sizes that are checked against doors and walls, a total that follows.
 - **Changing your mind.** Swaps, arrangements and styles on one tap, undo, and small edits days later.
 - **Light that is worked out** for your windows and lamps, and a page that still opens on an ordinary phone.
-- **A film and pictures** to send to people who don't use Claude.
+- **A film with music and pictures** to send to people who don't use Claude.
 - **Time.** The assistant spends it on your home, not on writing a 3D page once more.
 
 It is a starting point, not a cage. The guides give reasons rather than rules, every part of the page can be left out or replaced, and your assistant can write its own three.js wherever it knows better.
@@ -125,14 +125,14 @@ Plans, photos and films stay with you and your assistant. The skill tells it not
 |---|---|
 | Claude Code on Windows, Node 24, Chrome and Edge | used for all of this |
 | The finished page on a phone, opened from claude.ai | opens and works for one tester |
-| The film | made on Windows with Chrome |
+| The film | made on Windows with Chrome, with music |
 | Mac and Linux | the automatic tests pass there, a small film included. Nobody has worked with it there yet |
 | Claude in the browser and in the app, Safari, Firefox | not tried yet |
 | Codex, Gemini CLI, Cursor, Copilot, ChatGPT | not tried yet. Tell us how it went |
 
 ## How it works
 
-The assistant writes one file, `home.json`: rooms, doors, windows, furniture, prices. `scripts/build.mjs` checks it (what overlaps, what blocks a door, what is hard to walk past), works out the light, and packs everything into one HTML page. The page is drawn with [three.js](https://threejs.org), which it fetches when it opens; without internet a small stand-in in the page draws the same rooms. A film is drawn picture by picture and encoded by the browser on your computer.
+The assistant writes one file, `home.json`: rooms, doors, windows, furniture, prices. `scripts/build.mjs` checks it (what overlaps, what blocks a door, what is hard to walk past), works out the light, and packs everything into one HTML page. The page is drawn with [three.js](https://threejs.org), which it fetches when it opens; without internet a small stand-in in the page draws the same rooms. A film is drawn picture by picture and encoded by the browser on your computer; its music is computed from notes, without any recording.
 
 | Folder | What |
 |---|---|
