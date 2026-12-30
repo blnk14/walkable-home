@@ -1,0 +1,33 @@
+{ "title": "Example flat", "currency": "AUD", "ceiling": 260, "budget": 9000, "checked": "2026-12-24",
+  "style": { "walls": "#f1ebe1", "trim": "#fbf9f5", "doors": "#f1ece2" },
+  "look": { "name": "Oak and sage", "why": "Light oak, a sage green sofa and one warm chair." },
+  "looks": [
+    { "id": "walnut", "name": "Walnut and olive", "why": "Dark wood, olive walls behind the bed and the light bouclé sofa. Like a small hotel.",
+      "tones": { "wood": "#6b4a35", "metal": "#2b2925" },
+      "set": { "walls": "#cdc2aa", "walls:bed": "#7b8064", "floor": { "name": "Smoked oak", "pattern": "plank", "color": "#8a684a" }, "sofa": 1, "chair": "#5d6a4a", "rug": "#c9b99c" } },
+    { "id": "clay", "name": "Clay and linen", "why": "Clay walls and a rust red sofa. The warmest one, most of all in the evening.",
+      "tones": { "wood": "#a8733f" },
+      "set": { "walls": "#e6cdb6", "sofa": "#a85c40", "chair": "#efe4d2", "rug": "#ead9c0" } }
+  ],
+  "rooms": [
+    { "id": "living", "name": "Living room", "x": 0, "y": 0, "w": 480, "d": 400, "floor": { "name": "Oak boards", "pattern": "plank", "color": "#c69c6d", "own": true } },
+    { "id": "bed", "name": "Bedroom", "x": 490, "y": 0, "w": 340, "d": 400, "floor": { "name": "Oak boards", "pattern": "plank", "color": "#c69c6d", "own": true }, "walls": { "color": "#e4e3d6" } } ],
+  "openings": [
+    { "kind": "window", "room": "living", "wall": "N", "left": 120, "width": 220, "sill": 60, "height": 160 },
+    { "kind": "door", "room": "living", "wall": "S", "left": 40, "width": 90, "height": 204 },
+    { "kind": "door", "room": "bed", "wall": "W", "left": 30, "width": 82, "height": 204, "hinge": "left" },
+    { "kind": "window", "room": "bed", "wall": "N", "left": 90, "width": 160, "sill": 80, "height": 140 } ],
+  "items": [
+    { "id": "sofa", "kind": "sofa", "room": "living", "name": "Three-seat sofa", "price": 1500, "guess": true, "size": [215, 92, 82], "color": "#7e8b78", "arms": "slim", "cushionColors": ["#d8b98c", "#efe7da"], "wall": "W", "options": [ { "name": "Bouclé sofa", "price": 1900, "guess": true, "size": [230, 98, 78], "color": "#e6dccb", "material": "boucle", "arms": "round" }, { "name": "Sofa with a chaise", "price": 2300, "guess": true, "size": [270, 160, 84], "color": "#b06a49", "chaise": "left" } ] },
+    { "id": "rug", "kind": "rug", "room": "living", "name": "Wool rug", "price": 420, "guess": true, "size": [240, 170, 1], "color": "#e2d6c2", "color2": "#a8764e", "pattern": "border", "x": 185, "y": 200, "turn": 90 },
+    { "id": "coffee", "kind": "coffeetable", "room": "living", "name": "Round coffee table", "price": 390, "guess": true, "size": [80, 80, 36], "color": "#a87748", "shape": "round", "base": "drum", "x": 178, "y": 200 },
+    { "id": "chair", "kind": "armchair", "room": "living", "name": "Armchair", "price": 640, "guess": true, "size": [76, 78, 76], "color": "#b9643f", "style": "tub", "x": 310, "y": 120, "turn": 75 },
+    { "id": "tvunit", "kind": "tvunit", "room": "living", "name": "TV unit", "price": 560, "guess": true, "size": [180, 40, 48], "color": "#b98a5a", "fluted": true, "wall": "E", "left": 60 },
+    { "id": "tv", "kind": "tv", "room": "living", "name": "TV", "own": true, "size": [123, 20, 73], "on": "tvunit" },
+    { "id": "lamp", "kind": "floorlamp", "room": "living", "name": "Floor lamp", "price": 210, "guess": true, "size": [42, 42, 155], "wall": "W", "left": 10, "gap": 4 },
+    { "id": "plant", "kind": "plant", "room": "living", "name": "Plant", "price": 90, "guess": true, "size": [60, 60, 140], "x": 200, "y": 360 },
+    { "id": "art", "kind": "art", "room": "living", "name": "Framed print", "price": 180, "guess": true, "size": [90, 3, 70], "wall": "W", "up": 125, "color": "#efe4d0", "colors": ["#c9764b", "#5f7466", "#e0b36a"], "style": "shapes" },
+    { "id": "bedframe", "kind": "bed", "room": "bed", "name": "Queen bed", "price": 1100, "guess": true, "size": [160, 212, 105], "color": "#b98a5a", "bedding": "#ece6da", "throwColor": "#8b9a83", "wall": "E", "left": 100 },
+    { "id": "bedside", "kind": "bedside", "room": "bed", "name": "Bedside table", "price": 160, "guess": true, "size": [45, 40, 52], "color": "#b98a5a", "places": [ { "wall": "E", "left": 45 }, { "wall": "E", "left": 270 } ] },
+    { "id": "pendant", "kind": "pendant", "room": "bed", "name": "Paper pendant", "price": 95, "guess": true, "size": [50, 50, 70], "style": "paper", "x": 130, "y": 200 },
+    { "id": "curtains", "kind": "curtain", "room": "bed", "name": "Linen curtains", "price": 240, "guess": true, "size": [200, 8, 236], "wall": "N", "left": 70, "gap": 3 } ] }

@@ -1,0 +1,328 @@
+{
+ "title": "Same furniture, other places",
+ "currency": "AUD",
+ "ceiling": 262,
+ "detail": "detailed",
+ "base": {
+  "name": "As it is now",
+  "why": "The sofa has its back to the balcony and stands in the way to it."
+ },
+ "style": {
+  "walls": "#efe9df"
+ },
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living room",
+   "x": 0,
+   "y": 0,
+   "w": 560,
+   "d": 420,
+   "floor": {
+    "pattern": "plank",
+    "own": true
+   }
+  }
+ ],
+ "openings": [
+  {
+   "kind": "door",
+   "room": "living",
+   "wall": "W",
+   "left": 295,
+   "width": 85
+  },
+  {
+   "kind": "door",
+   "room": "living",
+   "wall": "S",
+   "left": 160,
+   "width": 240,
+   "height": 215,
+   "glass": true,
+   "slides": true
+  },
+  {
+   "kind": "window",
+   "room": "living",
+   "wall": "E",
+   "left": 130,
+   "width": 160,
+   "sill": 88,
+   "height": 125
+  }
+ ],
+ "items": [
+  {
+   "id": "rug",
+   "kind": "rug",
+   "room": "living",
+   "name": "Rug",
+   "own": true,
+   "size": [
+    240,
+    170,
+    1
+   ],
+   "color": "#cfc4b1",
+   "x": 160,
+   "y": 205
+  },
+  {
+   "id": "tvunit",
+   "kind": "tvunit",
+   "room": "living",
+   "name": "TV unit",
+   "own": true,
+   "size": [
+    180,
+    40,
+    45
+   ],
+   "wall": "N",
+   "left": 60
+  },
+  {
+   "id": "tv",
+   "kind": "tv",
+   "room": "living",
+   "on": "tvunit",
+   "name": "TV, 55 inch",
+   "own": true,
+   "size": [
+    123,
+    6,
+    71
+   ]
+  },
+  {
+   "id": "sofa",
+   "kind": "sofa",
+   "room": "living",
+   "name": "Sofa",
+   "own": true,
+   "size": [
+    220,
+    95,
+    80
+   ],
+   "x": 160,
+   "y": 305,
+   "face": "N",
+   "color": "#7d8791"
+  },
+  {
+   "id": "armchair",
+   "kind": "armchair",
+   "room": "living",
+   "name": "Armchair",
+   "own": true,
+   "size": [
+    78,
+    80,
+    78
+   ],
+   "x": 338,
+   "y": 322,
+   "face": "W",
+   "color": "#b98a5e"
+  },
+  {
+   "id": "coffee",
+   "kind": "coffeetable",
+   "room": "living",
+   "name": "Coffee table",
+   "own": true,
+   "size": [
+    110,
+    60,
+    38
+   ],
+   "x": 160,
+   "y": 185
+  },
+  {
+   "id": "desk",
+   "kind": "desk",
+   "room": "living",
+   "name": "Desk",
+   "own": true,
+   "size": [
+    120,
+    60,
+    74
+   ],
+   "wall": "N",
+   "left": 420
+  },
+  {
+   "id": "deskchair",
+   "kind": "chair",
+   "room": "living",
+   "name": "Desk chair",
+   "own": true,
+   "size": [
+    50,
+    52,
+    82
+   ],
+   "x": 480,
+   "y": 92,
+   "face": "N"
+  },
+  {
+   "id": "shelf",
+   "kind": "bookshelf",
+   "room": "living",
+   "name": "Bookshelf",
+   "own": true,
+   "size": [
+    80,
+    32,
+    190
+   ],
+   "wall": "E",
+   "left": 318
+  },
+  {
+   "id": "lamp",
+   "kind": "floorlamp",
+   "room": "living",
+   "name": "Floor lamp",
+   "own": true,
+   "size": [
+    40,
+    40,
+    155
+   ],
+   "x": 290,
+   "y": 40
+  },
+  {
+   "id": "plant",
+   "kind": "plant",
+   "room": "living",
+   "name": "Rubber plant",
+   "own": true,
+   "size": [
+    60,
+    60,
+    140
+   ],
+   "x": 35,
+   "y": 385
+  },
+  {
+   "id": "pouf",
+   "kind": "ottoman",
+   "only": [
+    "talk"
+   ],
+   "room": "living",
+   "name": "Pouf",
+   "guess": true,
+   "price": 180,
+   "size": [
+    50,
+    50,
+    40
+   ],
+   "x": 330,
+   "y": 170,
+   "color": "#c9a27a"
+  },
+  {
+   "id": "reading",
+   "kind": "floorlamp",
+   "only": [
+    "work"
+   ],
+   "room": "living",
+   "name": "Reading lamp",
+   "guess": true,
+   "price": 90,
+   "size": [
+    36,
+    36,
+    150
+   ],
+   "x": 28,
+   "y": 175
+  }
+ ],
+ "layouts": [
+  {
+   "id": "talk",
+   "name": "For talking",
+   "why": "Sofa and armchair face each other, and the way to the balcony is free. The TV is off to the side.",
+   "moves": {
+    "sofa": {
+     "wall": "W",
+     "left": 45
+    },
+    "coffee": {
+     "x": 170,
+     "y": 268,
+     "face": "E"
+    },
+    "rug": {
+     "x": 185,
+     "y": 268,
+     "face": "E"
+    },
+    "armchair": {
+     "x": 285,
+     "y": 285,
+     "face": "W"
+    },
+    "plant": {
+     "x": 520,
+     "y": 385
+    },
+    "shelf": {
+     "wall": "N",
+     "left": 330
+    },
+    "desk": {
+     "wall": "E",
+     "left": 60
+    },
+    "deskchair": {
+     "x": 468,
+     "y": 120,
+     "face": "E"
+    }
+   }
+  },
+  {
+   "id": "work",
+   "name": "Desk at the window",
+   "why": "The desk gets the daylight. The sofa moves closer to the TV, so there is one clear way to the balcony.",
+   "moves": {
+    "desk": {
+     "wall": "E",
+     "left": 150
+    },
+    "deskchair": {
+     "x": 468,
+     "y": 210,
+     "face": "E"
+    },
+    "sofa": {
+     "x": 160,
+     "y": 272,
+     "face": "N"
+    },
+    "coffee": {
+     "x": 160,
+     "y": 165
+    },
+    "rug": {
+     "x": 160,
+     "y": 185
+    },
+    "armchair": "out"
+   }
+  }
+ ]
+}

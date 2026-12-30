@@ -1,0 +1,6 @@
+tests/out/
+*.light.json
+*.first.json
+.DS_Store
+node_modules/
+dist/

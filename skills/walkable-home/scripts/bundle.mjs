@@ -1,0 +1,11 @@
+// Puts the modules of the page into one text: every module keeps its own names, what it exports becomes one object, and an import reads from that object.
+import {readFileSync} from 'node:fs'; import {fileURLToPath} from 'node:url';
+export const asset=f=>readFileSync(fileURLToPath(new URL('../assets/'+f,import.meta.url)),'utf8').replace(/\r\n/g,'\n');
+// again: modules that are kept as a function too (F + name), so that a helper thread of the page can be given their text. asleep: modules that are only kept that way, for a helper alone
+export function bundler(again=[],A=asset,asleep=[]){ const
+  mods=[], code=[], gives={}, want=(m,n)=>{ for (const x of n.split(',').map(x=>x.split(/ as |:/)[0].trim()).filter(Boolean)) if (!gives[m].some(g=>g.split(':')[0]===x)) gives[m].push(x); }, // `export const a=1, b=2` hides b, so what others ask for is added too
+  nameOf=f=>'M_'+f.replace(/^.*\//,'').replace(/\W/g,'_');
+function add(f){ if (mods.includes(f)) return nameOf(f); let s=A(f), pre=[], out=[]; const dir=f.includes('/')?f.replace(/[^/]*$/,''):'', real=p=>{ const x=(dir+p).split('/'), o=[]; for (const q of x) q==='..'?o.pop():q!=='.'&&q&&o.push(q); return o.join('/'); };
+  s=s.replace(/^import \* as THREE from 'three';?$/gm,'').replace(/^import \{([^}]*)\} from '([^']+)';?$/gm,(_,n,p)=>{ const m=add(real(p)); want(m,n); pre.push(`const {${n.replace(/ as /g,':')}}=${m};`); return ''; }).replace(/^export \{([^}]*)\} from '([^']+)';?$/gm,(_,n,p)=>{ const m=add(real(p)); want(m,n); out.push(...n.split(',').map(x=>`${x.trim()}:${m}.${x.trim()}`)); return ''; }).replace(/^export \{([^}]*)\};?$/gm,(_,n)=>{ out.push(...n.split(',').map(x=>x.trim()).filter(Boolean)); return ''; });
+  s=s.replace(/(^|; )export ((?:async )?function|const|let|class) (\w+)/gm,(_,b,k,n)=>{ out.push(n); return `${b}${k} ${n}`; }); if (/^import |^export /m.test(s)) throw Error('could not bundle '+f); const me=nameOf(f); mods.push(f); gives[me]=[...new Set(out)]; code.push(()=>{ const body=`()=>{\n${pre.join('\n')}\n${s}\nreturn {${gives[me].join(',')}};\n}`; return asleep.includes(f)?`const F${me}=${body};`:again.includes(f)?`const F${me}=${body}, ${me}=F${me}();`:`const ${me}=(${body})();`; }); return me; }
+const use=(f,n)=>{ const m=add(f); want(m,n); return `const {${n}}=${m};`; }; return {use,text:()=>code.map(c=>c()).join('\n')}; }

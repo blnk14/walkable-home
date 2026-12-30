@@ -1,0 +1,77 @@
+{
+ "title": "One room",
+ "ceiling": 255,
+ "detail": "detailed",
+ "style": {
+  "walls": "#f2ede4"
+ },
+ "hide": [
+  "above",
+  "map"
+ ],
+ "rooms": [
+  {
+   "id": "room",
+   "name": "My room",
+   "x": 0,
+   "y": 0,
+   "w": 380,
+   "d": 320,
+   "guess": true,
+   "floor": {
+    "pattern": "plank",
+    "own": true
+   }
+  }
+ ],
+ "openings": [
+  {
+   "kind": "door",
+   "room": "room",
+   "wall": "S",
+   "left": 30,
+   "width": 80
+  },
+  {
+   "kind": "window",
+   "room": "room",
+   "wall": "N",
+   "left": 120,
+   "width": 140,
+   "sill": 90,
+   "height": 120
+  }
+ ],
+ "items": [
+  {
+   "id": "bed",
+   "kind": "bed",
+   "room": "room",
+   "name": "Bed",
+   "own": true,
+   "size": [
+    140,
+    205,
+    95
+   ],
+   "wall": "W",
+   "left": 60,
+   "color": "#8b8378"
+  },
+  {
+   "id": "desk",
+   "kind": "desk",
+   "room": "room",
+   "name": "Desk",
+   "own": true,
+   "size": [
+    120,
+    60,
+    74
+   ],
+   "wall": "E",
+   "left": 80,
+   "color": "#c79f6e"
+  }
+ ]
+}

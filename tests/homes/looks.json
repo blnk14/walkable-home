@@ -1,0 +1,246 @@
+{
+ "title": "Two looks",
+ "currency": "AUD",
+ "ceiling": 262,
+ "detail": "detailed",
+ "style": {
+  "walls": "#efe9df"
+ },
+ "look": {
+  "name": "Oak and grey",
+  "why": "As it is now."
+ },
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living room",
+   "x": 0,
+   "y": 0,
+   "w": 520,
+   "d": 400,
+   "floor": {
+    "pattern": "plank",
+    "color": "#c9a57a",
+    "own": true
+   }
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 540,
+   "y": 0,
+   "w": 160,
+   "d": 400,
+   "floor": {
+    "pattern": "plank",
+    "color": "#c9a57a",
+    "own": true
+   }
+  }
+ ],
+ "openings": [
+  {
+   "kind": "door",
+   "room": "living",
+   "wall": "E",
+   "left": 60,
+   "width": 85
+  },
+  {
+   "kind": "door",
+   "room": "hall",
+   "wall": "S",
+   "left": 40,
+   "width": 90
+  },
+  {
+   "kind": "window",
+   "room": "living",
+   "wall": "S",
+   "left": 150,
+   "width": 220,
+   "sill": 60,
+   "height": 160
+  }
+ ],
+ "items": [
+  {
+   "id": "rug",
+   "kind": "rug",
+   "room": "living",
+   "name": "Rug",
+   "own": true,
+   "size": [
+    240,
+    170,
+    1
+   ],
+   "color": "#cfc4b1",
+   "x": 230,
+   "y": 210
+  },
+  {
+   "id": "sofa",
+   "kind": "sofa",
+   "room": "living",
+   "name": "Sofa",
+   "own": true,
+   "size": [
+    210,
+    92,
+    80
+   ],
+   "color": "#7d8791",
+   "wall": "N",
+   "left": 130,
+   "options": [
+    {
+     "name": "Sand sofa",
+     "guess": true,
+     "price": 1400,
+     "color": "#d8c7a8"
+    }
+   ]
+  },
+  {
+   "id": "armchair",
+   "kind": "armchair",
+   "room": "living",
+   "name": "Armchair",
+   "own": true,
+   "size": [
+    78,
+    80,
+    78
+   ],
+   "color": "#b98a5e",
+   "x": 400,
+   "y": 300,
+   "face": "W"
+  },
+  {
+   "id": "coffee",
+   "kind": "coffeetable",
+   "room": "living",
+   "name": "Coffee table",
+   "own": true,
+   "size": [
+    110,
+    60,
+    38
+   ],
+   "color": "#b8895a",
+   "material": "wood",
+   "x": 230,
+   "y": 190
+  },
+  {
+   "id": "shelf",
+   "kind": "bookshelf",
+   "room": "living",
+   "name": "Bookshelf",
+   "own": true,
+   "size": [
+    80,
+    32,
+    190
+   ],
+   "color": "#b8895a",
+   "wall": "W",
+   "left": 150
+  },
+  {
+   "id": "lamp",
+   "kind": "floorlamp",
+   "room": "living",
+   "name": "Floor lamp",
+   "own": true,
+   "size": [
+    40,
+    40,
+    155
+   ],
+   "color": "#b08d57",
+   "x": 60,
+   "y": 60
+  },
+  {
+   "id": "bench",
+   "kind": "benchseat",
+   "room": "hall",
+   "name": "Bench",
+   "own": true,
+   "size": [
+    100,
+    36,
+    45
+   ],
+   "color": "#b8895a",
+   "wall": "E",
+   "left": 150
+  },
+  {
+   "id": "stool",
+   "kind": "sidetable",
+   "room": "living",
+   "name": "Side table",
+   "own": true,
+   "size": [
+    45,
+    45,
+    45
+   ],
+   "color": "#c9b48f",
+   "x": 400,
+   "y": 230,
+   "only": [
+    "sand"
+   ]
+  }
+ ],
+ "looks": [
+  {
+   "id": "dark",
+   "name": "Dark and green",
+   "why": "Dark walls, walnut and a deep green sofa. For evenings.",
+   "tones": {
+    "wood": "#5a3f2c",
+    "metal": "#26241f"
+   },
+   "set": {
+    "walls": "#5b6157",
+    "floor": {
+     "name": "Smoked oak",
+     "color": "#7a5a41"
+    },
+    "sofa": "#2f4a3c",
+    "rug": "#a89a82"
+   }
+  },
+  {
+   "id": "sand",
+   "name": "Sand",
+   "why": "White walls and the sand sofa. Light and quiet.",
+   "set": {
+    "walls": "#f7f5f0",
+    "sofa": "Sand sofa",
+    "armchair": "#8b4a34"
+   },
+   "moves": {
+    "coffee": {
+     "x": 230,
+     "y": 170
+    },
+    "armchair": {
+     "x": 90,
+     "y": 330,
+     "face": "N"
+    },
+    "lamp": {
+     "x": 430,
+     "y": 350
+    }
+   }
+  }
+ ]
+}

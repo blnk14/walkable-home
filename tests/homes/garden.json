@@ -1,0 +1,293 @@
+{
+ "title": "Garden test",
+ "currency": "AUD",
+ "ceiling": 270,
+ "detail": "detailed",
+ "style": {
+  "walls": "#f1ebe1",
+  "outside": {
+   "name": "Dark red brick",
+   "finish": "brickred",
+   "price_m2": 140,
+   "guess": true,
+   "options": [
+    {
+     "name": "Cream render",
+     "finish": "rendersand",
+     "price_m2": 70,
+     "guess": true
+    }
+   ]
+  },
+  "roof": {
+   "name": "Hip roof, grey tiles",
+   "shape": "hip",
+   "pitch": 24,
+   "finish": "rooftiles",
+   "price_m2": 75,
+   "guess": true,
+   "options": [
+    {
+     "name": "Corrugated steel",
+     "finish": "corrugated",
+     "color": "#4d5560",
+     "price_m2": 60,
+     "guess": true
+    }
+   ]
+  }
+ },
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 0,
+   "y": 0,
+   "w": 620,
+   "d": 480,
+   "floor": {
+    "pattern": "plank",
+    "own": true
+   }
+  },
+  {
+   "id": "bed",
+   "name": "Bedroom",
+   "x": 630,
+   "y": 0,
+   "w": 400,
+   "d": 380,
+   "floor": {
+    "pattern": "carpet",
+    "own": true
+   }
+  },
+  {
+   "id": "garage",
+   "name": "Garage",
+   "x": 630,
+   "y": 390,
+   "w": 400,
+   "d": 560,
+   "floor": {
+    "pattern": "concrete",
+    "color": "#a9a6a0",
+    "own": true
+   }
+  },
+  {
+   "id": "terrace",
+   "name": "Terrace",
+   "x": 60,
+   "y": 505,
+   "w": 520,
+   "d": 260,
+   "outdoor": true,
+   "floor": {
+    "pattern": "deck",
+    "own": true
+   }
+  },
+  {
+   "id": "garden",
+   "name": "Garden",
+   "x": -300,
+   "y": 770,
+   "w": 900,
+   "d": 600,
+   "outdoor": true,
+   "floor": {
+    "pattern": "grass",
+    "own": true
+   }
+  }
+ ],
+ "openings": [
+  {
+   "kind": "door",
+   "room": "living",
+   "wall": "S",
+   "left": 170,
+   "width": 300,
+   "height": 220,
+   "glass": true,
+   "slides": true,
+   "panes": 3
+  },
+  {
+   "kind": "door",
+   "room": "living",
+   "wall": "W",
+   "left": 60,
+   "width": 95,
+   "height": 212,
+   "color": "#27424a"
+  },
+  {
+   "kind": "door",
+   "room": "living",
+   "to": "bed",
+   "wall": "E",
+   "left": 100,
+   "width": 85
+  },
+  {
+   "kind": "window",
+   "room": "bed",
+   "wall": "N",
+   "left": 100,
+   "width": 200,
+   "sill": 80,
+   "height": 130
+  },
+  {
+   "kind": "window",
+   "room": "living",
+   "wall": "N",
+   "left": 200,
+   "width": 220,
+   "sill": 80,
+   "height": 130
+  },
+  {
+   "kind": "door",
+   "room": "garage",
+   "wall": "S",
+   "left": 60,
+   "width": 280,
+   "height": 220,
+   "color": "#5a5f61"
+  }
+ ],
+ "items": [
+  {
+   "id": "sofa",
+   "kind": "sofa",
+   "room": "living",
+   "name": "Sofa",
+   "own": true,
+   "size": [
+    220,
+    95,
+    80
+   ],
+   "wall": "E",
+   "left": 220,
+   "color": "#8b9484"
+  },
+  {
+   "id": "art",
+   "kind": "art",
+   "room": "living",
+   "name": "My painting",
+   "own": true,
+   "size": [
+    140,
+    3,
+    99
+   ],
+   "up": 105,
+   "wall": "E",
+   "left": 260,
+   "image": "painting.jpg",
+   "frame": "#2b2622",
+   "options": [
+    {
+     "name": "Tall crop, white mount",
+     "own": true,
+     "size": [
+      70,
+      3,
+      100
+     ],
+     "image": "painting.jpg",
+     "frame": "#c9a27a",
+     "mount": 7
+    },
+    {
+     "name": "Without a frame",
+     "own": true,
+     "size": [
+      120,
+      3,
+      85
+     ],
+     "image": "painting.jpg",
+     "frame": "none"
+    },
+    {
+     "name": "Drawn picture",
+     "guess": true,
+     "price": 120,
+     "style": "hills",
+     "colors": [
+      "#ebe5d9",
+      "#55686d"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olive",
+   "kind": "plant",
+   "style": "tree",
+   "room": "garden",
+   "name": "Olive tree",
+   "own": true,
+   "size": [
+    260,
+    260,
+    380
+   ],
+   "color": "#7d8a62",
+   "x": 180,
+   "y": 300
+  },
+  {
+   "id": "bush",
+   "kind": "plant",
+   "style": "bush",
+   "room": "garden",
+   "name": "Westringia",
+   "own": true,
+   "size": [
+    110,
+    110,
+    90
+   ],
+   "color": "#8d9a7c",
+   "x": 420,
+   "y": 80
+  },
+  {
+   "id": "hedge",
+   "kind": "plant",
+   "style": "hedge",
+   "room": "garden",
+   "name": "Hedge",
+   "own": true,
+   "size": [
+    420,
+    60,
+    120
+   ],
+   "color": "#5e7440",
+   "x": 500,
+   "y": 560
+  },
+  {
+   "id": "pot",
+   "kind": "plant",
+   "room": "terrace",
+   "name": "Pot plant",
+   "own": true,
+   "size": [
+    60,
+    60,
+    110
+   ],
+   "x": 60,
+   "y": 60
+  }
+ ]
+}

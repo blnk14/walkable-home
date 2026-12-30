@@ -1,0 +1,13 @@
+{
+  "name": "walkable-home",
+  "description": "One skill: a 3D home to walk through, made from a plan, taped sizes or photos.",
+  "owner": { "name": "the walkable-home authors" },
+  "plugins": [
+    {
+      "name": "walkable-home",
+      "source": "./",
+      "description": "Turns a floor plan, taped sizes, photos or a video into a 3D home you walk through in the browser.",
+      "category": "design"
+    }
+  ]
+}
