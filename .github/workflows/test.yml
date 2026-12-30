@@ -9,11 +9,16 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  test:
+  # everything but the pages, on every system
+  short:
     name: ${{ matrix.os }}, Node ${{ matrix.node }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 45
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -26,10 +31,37 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
-      - run: node tests/all.mjs
+      - run: node tests/all.mjs --short
+
+  # these computers have no graphics card and draw a page very slowly, so the pages are shared out
+  pages:
+    name: ${{ matrix.run }}${{ matrix.os && format(', {0}', matrix.os) || '' }}
+    runs-on: ${{ matrix.os || 'ubuntu-latest' }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        run:
+          - page.mjs example
+          - page.mjs quick arrangements
+          - page.mjs garden
+          - page.mjs looks one photo frame
+          - page.mjs arrangements garden --phone
+          - page.mjs looks one frame --phone
+          - extend.mjs
+          - extend.mjs --phone
+        include:
+          - { run: page.mjs quick, os: windows-latest }
+          - { run: page.mjs quick, os: macos-latest }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node tests/${{ matrix.run }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: pictures-${{ matrix.os }}-node${{ matrix.node }}
-          path: tests/out/*.jpg
+          name: pictures-${{ strategy.job-index }}
+          path: tests/out/**/*.jpg
           if-no-files-found: ignore
