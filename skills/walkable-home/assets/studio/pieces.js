@@ -1,4 +1,4 @@
-// Every kind of furniture as a recipe of real-sized parts, the same recipe language Claude writes for a photo.
+// Every kind of furniture as a recipe of real-sized parts, the same recipe language an assistant writes for a photo.
 // Centimetres. x = right, y = up, z = front. The piece fills w x d and is h high.
 import { box, pad, soft, pillow, cloth, turned, bar, sheet, shell, round, oval, pebble, legs4, BOOKS, books, bowl, vase, twigs, under, flatUnder, tap, padBack, mix, dark, light } from './kit.js';
 const WALNUT = '#564333', SMOKE = '#3d3027', CREAM = '#efe9dd', LINEN = '#f4f0e8';

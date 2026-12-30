@@ -12,7 +12,7 @@ The page is built from parts, like bricks. A part turns up only when this home h
 | from above | Does it all fit, and how does one get through? | always | it is about a wall, a picture, a colour |
 | outside | How does the house look? | `outdoor` rooms, a `roof` or a described `outside` (`home-json.md`) | |
 | evening | How is it after dark? | there is a lamp | light is not their question |
-| looks | What if it were a different style? | you wrote `looks`, or the page can ask Claude (`looks.md`). In a wide window they lie open, each with its three colours, and with its price if the prices differ | they know what they want |
+| looks | What if it were a different style? | you wrote `looks`, or the page can ask an assistant (`looks.md`). In a wide window they lie open, each with its three colours, and with its price if the prices differ | they know what they want |
 | arrangements | What if things stood differently? | you wrote `layouts` (`advice.md`) | nothing may move |
 | list and total | What is it, what does it cost, where do I get it? | always; without prices it says "List" | it is not about buying |
 | swaps | This one or that one? | an item has `options` | |

@@ -6,12 +6,12 @@
 
 [**Walk through the demo**](https://blnk14.github.io/walkable-home/demo/) · [**Watch the film**](https://blnk14.github.io/walkable-home/docs/film.mp4) · [Get it](#get-it) · [What to ask](#what-to-ask) · [How true is it?](#how-true-is-it)
 
-Walkable home is a *skill*: a folder of instructions and scripts for an AI assistant such as Claude. You talk about your home, the assistant builds one web page, and that page works on a phone and on a laptop:
+Walkable home is a *skill*: a folder of instructions and scripts for an AI assistant. It follows the open [Agent Skills](https://agentskills.io) format, so it is not tied to one of them: Claude, Codex, Gemini CLI, Cursor, GitHub Copilot or another that can run programs. You talk about your home, the assistant builds one web page, and that page works on a phone and on a laptop:
 
 - **Tap a sofa and swap it** for another real one, with its price and a link to the shop.
 - **Move things, take them out, undo.** The total follows.
 - **Flip between arrangements** of the same room, each with its reason, like advice from an interior designer.
-- **Change the whole style with one tap,** and let Claude make a new one from a few words or a picture you like.
+- **Change the whole style with one tap,** and let the assistant make a new one from a few words or a picture you like.
 - **Find your way on a real floor plan.** From a film of your flat the assistant draws its best guess first and asks whether it is right.
 - **Try what you own or made yourself:** your armchair from a photo, your painting on the wall.
 - **Go outside:** cladding, roof, terrace, plants, even a doghouse.
@@ -46,7 +46,30 @@ Write as you would to a friend. For example:
 
 ## Get it
 
-### Claude, in the browser or the desktop app
+### Try it with any assistant
+
+Give an assistant that can run programs the link and your wish in one message. It fetches the folder and follows it, nothing gets installed:
+
+> Use the skill at https://github.com/blnk14/walkable-home and make me a bedroom I can walk through, 3.6 x 3.2 m, door on a short side, window opposite.
+
+### Install it: Codex, Gemini CLI, Cursor, GitHub Copilot, Claude Code and others
+
+With the [GitHub command line](https://cli.github.com/manual/gh_skill_install), version 2.90 or newer:
+
+```
+gh skill install blnk14/walkable-home walkable-home --agent codex --scope user
+```
+
+Put `gemini-cli`, `cursor`, `github-copilot`, `claude-code` or another name in place of `codex`. Or copy the folder `skills/walkable-home` yourself to where your tool looks for skills; for many of them that is `~/.agents/skills/`.
+
+Claude Code can also take it as a plugin:
+
+```
+/plugin marketplace add blnk14/walkable-home
+/plugin install walkable-home@walkable-home
+```
+
+### The Claude app, in the browser or on the desktop
 
 1. In Settings, under Capabilities, switch on **Code execution and file creation**.
 2. Download [`walkable-home.zip`](https://github.com/blnk14/walkable-home/releases/latest/download/walkable-home.zip). Do not unpack it.
@@ -55,38 +78,17 @@ Write as you would to a friend. For example:
 
 Skills work on every Claude plan. ([Anthropic's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude))
 
-### Claude Code
+### ChatGPT
 
-```
-/plugin marketplace add blnk14/walkable-home
-/plugin install walkable-home@walkable-home
-```
-
-### Only want to try it once?
-
-Give an assistant that can run programs, such as Claude Code, the link and your wish in one message. It fetches the folder and follows it, nothing gets installed:
-
-> Use the skill at https://github.com/blnk14/walkable-home and make me a bedroom I can walk through, 3.6 x 3.2 m, door on a short side, window opposite.
-
-### Codex, Gemini CLI, Cursor, GitHub Copilot and others
-
-The folder `skills/walkable-home` follows the open [Agent Skills](https://agentskills.io) format. With the [GitHub command line](https://cli.github.com/manual/gh_skill_install), version 2.90 or newer:
-
-```
-gh skill install blnk14/walkable-home walkable-home --agent codex --scope user
-```
-
-Put `gemini-cli`, `cursor`, `github-copilot` or another name in place of `codex`. Or copy the folder yourself to where your tool looks for skills; for many of them that is `~/.agents/skills/`.
-
-**Any other assistant** that can run programs: give it this folder and say "Read skills/walkable-home/SKILL.md and follow it."
+Some work and school plans can [upload a skill](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) as well. We have not tried it there.
 
 ### What it needs
 
-[Node](https://nodejs.org) 18 or newer, which Claude's own workspace has. Nothing else gets installed. If there is a Chrome, Edge or Chromium, the assistant can look at its own work before it shows you.
+[Node](https://nodejs.org) 18 or newer, on your computer or in the assistant's own workspace (the Claude app has it). Nothing else gets installed. If there is a Chrome, Edge or Chromium, the assistant can look at its own work before it shows you.
 
 ## Do you need it?
 
-Claude can write a room in 3D without any skill, and the result can look very good. We compared: the same small living room, once with the skill and once without, with two other Claudes as judges who were not told which was which. Without the skill won the first round, and after repairs it came out even, one vote each. So for one room to look at, just ask.
+A good assistant can write a room in 3D without any skill, and the result can look very good. We compared, with Claude: the same small living room, once with the skill and once without, with two other Claudes as judges who were not told which was which. Without the skill won the first round, and after repairs it came out even, one vote each. So for one room to look at, just ask.
 
 The skill is worth it when the page has to be *used*:
 
@@ -94,7 +96,7 @@ The skill is worth it when the page has to be *used*:
 - **Things to buy.** Prices seen in a shop and dated, sizes that are checked against doors and walls, a total that follows.
 - **Changing your mind.** Swaps, arrangements and styles on one tap, undo, and small edits days later.
 - **Light that is worked out** for your windows and lamps, and a page that still opens on an ordinary phone.
-- **A film with music and pictures** to send to people who don't use Claude.
+- **A film with music and pictures** to send to people who don't use an assistant.
 - **Time.** The assistant spends it on your home, not on writing a 3D page once more.
 
 It is a starting point, not a cage. The guides give reasons rather than rules, every part of the page can be left out or replaced, and your assistant can write its own three.js wherever it knows better.

@@ -9,9 +9,9 @@ Light is most of what makes a room look real, and here three.js gives you half.
 | Light | three.js | So |
 |---|---|---|
 | Sun and lamps that shine straight on something, and their shadows | yes | one sun with a shadow is plenty. Every further lamp with a shadow draws the home again, a round one six times |
-| Light that comes off the floor, the walls and the sky, and fills the rest of the room | **not by itself** | work it out once and keep it. Without it, rooms look flat and grey, or black behind the sofa |
-| Mirroring in floors, metal and glass | only what you hand it | a small all-round picture of this room, not of some studio |
-| Soft dark lines where things meet | only as an extra pass | worth it in the picture that stands still |
+| Light that comes off the floor, the walls and the sky, and fills the rest of the room (global illumination) | **not by itself** | work it out once and keep it. Without it, rooms look flat and grey, or black behind the sofa |
+| Mirroring in floors, metal and glass (environment maps, reflection probes) | only what you hand it | a small all-round picture of this room, not of some studio |
+| Soft dark lines where things meet (ambient occlusion, contact shadows) | only as an extra pass | worth it in the picture that stands still |
 
 An `AmbientLight` or a `scene.environment` fills the dark too, but equally everywhere, also under the bed and in a room without a window. That evenness is what the eye reads as "computer".
 
