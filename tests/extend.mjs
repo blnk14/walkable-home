@@ -49,7 +49,7 @@ const blocks = [...readFileSync(join(skill, 'references/extend.md'), 'utf8').mat
 
 let failed = 0;
 const say = (what, ok, seen = '') => { if (!ok) failed++; console.log(ok ? 'pass' : 'FAIL', what, ok ? '' : `\n${seen}`); };
-const run = (file, ...a) => { const r = spawnSync(process.execPath, [join(skill, 'scripts', file), ...a], { encoding: 'utf8', timeout: 200000 }); return { ok: !r.status, text: (r.stdout || '') + (r.stderr || '') }; };
+const run = (file, ...a) => { const r = spawnSync(process.execPath, [join(skill, 'scripts', file), ...a], { encoding: 'utf8', timeout: 2000 * (+process.env.WALKABLE_SECONDS || 100) }); return { ok: !r.status, text: (r.stdout || '') + (r.stderr || '') }; };
 if (!only.length) say(`${blocks.length} examples, each with a visit here`, blocks.length === visits.length, `${blocks.length} examples, ${visits.length} visits`);
 for (const [i, code] of blocks.entries()) {
   if (only.length && !only.includes(i + 1)) continue;

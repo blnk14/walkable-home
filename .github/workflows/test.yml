@@ -13,6 +13,9 @@ concurrency:
   group: test-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  WALKABLE_SECONDS: 500
+
 jobs:
   # everything but the pages, on every system
   short:
@@ -49,7 +52,8 @@ jobs:
           - page.mjs arrangements garden --phone
           - page.mjs looks one frame --phone
           - extend.mjs
-          - extend.mjs --phone
+          - extend.mjs 1 2 3 4 --phone
+          - extend.mjs 5 6 7 --phone
         include:
           - { run: page.mjs quick, os: windows-latest }
           - { run: page.mjs quick, os: macos-latest }

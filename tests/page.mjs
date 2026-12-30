@@ -10,6 +10,7 @@ import { join } from 'node:path';
 const here = fileURLToPath(new URL('.', import.meta.url)), skill = process.env.SKILL || join(here, '../skills/walkable-home'), out = join(here, 'out');
 const { chrome } = await import(pathToFileURL(join(skill, 'scripts/chrome.mjs')).href), { SLIPS } = await import(pathToFileURL(join(skill, 'scripts/slips.mjs')).href);
 const args = process.argv.slice(2), phone = args.includes('--phone'), only = args.filter(a => !a.startsWith('--'));
+const PATIENCE = +process.env.WALKABLE_SECONDS || 100; // seconds. A computer without a graphics card needs more
 mkdirSync(out, { recursive: true });
 
 const homes = {
@@ -43,7 +44,7 @@ async function visit(name, use, sheetName = name) {
       async open(hash = '') {
         await send('Page.navigate', { url: 'about:blank' });
         await send('Page.navigate', { url: pathToFileURL(page).href + '?shot' + hash });
-        for (let i = 0; i < 600 && !await run('!!window.planner'); i++) await wait(100);
+        for (let i = 0; i < 6 * PATIENCE && !await run('!!window.planner'); i++) await wait(100);
         await calm();
         for (let i = 0; i < 100 && !await run(`document.elementFromPoint(innerWidth / 2, innerHeight / 2) === document.querySelector('#c')`); i++) await wait(100);
       },
