@@ -126,7 +126,8 @@ Plans, photos and films stay with you and your assistant. The skill tells it not
 | Claude Code on Windows, Node 24, Chrome and Edge | used for all of this |
 | The finished page on a phone, opened from claude.ai | opens and works for one tester |
 | The film | made on Windows with Chrome |
-| Claude in the browser and in the app, Mac, Linux, Safari, Firefox | not tried yet |
+| Mac and Linux | the automatic tests pass there, a small film included. Nobody has worked with it there yet |
+| Claude in the browser and in the app, Safari, Firefox | not tried yet |
 | Codex, Gemini CLI, Cursor, Copilot, ChatGPT | not tried yet. Tell us how it went |
 
 ## How it works

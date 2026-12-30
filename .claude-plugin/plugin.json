@@ -1,7 +1,7 @@
 {
   "name": "walkable-home",
   "description": "Turns a floor plan, taped sizes, photos or a video into a 3D home you walk through in the browser, with real furniture to swap, arrangements to compare and the total cost.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": { "name": "the walkable-home authors" },
   "license": "MIT",
   "keywords": ["home", "interior-design", "floor-plan", "3d", "furniture", "renovation"]

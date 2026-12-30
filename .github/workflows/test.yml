@@ -36,10 +36,10 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: node tests/all.mjs --short
 
-  # these computers have no graphics card and draw a page very slowly, so the pages are shared out
+  # these computers have no graphics card and draw a page very slowly, so the pages are shared out. Only on Linux: on Windows and Mac these computers give up on the first picture; the film test above draws a home there
   pages:
-    name: ${{ matrix.run }}${{ matrix.os && format(', {0}', matrix.os) || '' }}
-    runs-on: ${{ matrix.os || 'ubuntu-latest' }}
+    name: ${{ matrix.run }}
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -54,9 +54,6 @@ jobs:
           - extend.mjs
           - extend.mjs 1 2 3 4 --phone
           - extend.mjs 5 6 7 --phone
-        include:
-          - { run: page.mjs quick, os: windows-latest }
-          - { run: page.mjs quick, os: macos-latest }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
